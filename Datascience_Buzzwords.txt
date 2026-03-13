@@ -1,0 +1,246 @@
+-: Was ist so wichtig an Daten?
+
+In der heutigen Zeit geht
+
+die Aufrechterhaltung eines gesunden Unternehmens Hand
+
+in Hand mit der Arbeit mit Daten.
+
+Ob Sie es nun verstehen oder nicht,
+
+es lässt sich nicht leugnen,
+
+dass Daten die Grundlage jedes erfolgreichen Unternehmens sind,
+
+und die führenden Unternehmer sind sich bewusst, dass ein
+
+tieferer Blick in die Daten das ist, was sie über
+
+die Konkurrenz herausragen lässt.
+
+Beginnen wir mit dem Datenteam
+
+oder dem Big-Data-Team.
+
+Sie werden ein geschäftliches Problem lösen wollen.
+
+Das Team wird sich zunächst intensiv
+
+mit den verfügbaren Daten befassen.
+
+Auf dieser Grundlage stellt
+
+das Business-Intelligence-Team
+
+ein Dashboard für Geschäftseinblicke bereit.
+
+Nachdem das Dashboard fertig ist, wird
+
+das Data-Science-Team einige Business-Analytics- oder Data-Analytics-Tools
+
+verwenden, um Modelle zu entwickeln, die zukünftige
+
+Ergebnisse vorhersagen können.
+
+Bleiben Sie am Telefon!
+
+Wovon in aller Welt reden wir hier?
+
+Wenn Sie kein Datenwissenschaftler sind, werden Sie vielleicht
+
+denken, dass wir einfach nur Wörter aus dem Wörterbuch heraussuchen
+
+und sie wahllos aneinanderreihen.
+
+Nö.
+
+Dies sind aktuelle Schlagworte aus der Datenwissenschaft.
+
+Und nicht nur das, es gibt
+
+noch viele andere ähnliche Formulierungen.
+
+Kein Wunder, dass Sie verwirrt
+
+sind, aber keine Angst.
+
+Es ist völlig verständlich, dass Sie sich so fühlen.
+
+Lassen Sie uns ein wenig Licht
+
+ins Dunkel bringen, wie die Dinge so kompliziert geworden sind.
+
+Eine Ursache für diese Verwirrung ist die ständige Weiterentwicklung
+
+der Data-Science-Branche und damit
+
+auch der Bedeutung dieser Schlagworte.
+
+Das macht die Situation sehr kompliziert.
+
+Jemand, der vor 25
+
+Jahren den Titel Statistiker trug, war beispielsweise für das
+
+Sammeln und Bereinigen von Datensätzen
+
+und die Anwendung verschiedener
+
+statistischer Methoden auf die Daten zuständig.
+
+Nach einigen Jahren jedoch, mit dem Wachstum der Daten und
+
+der radikalen Verbesserung der Technologie, würde
+
+dieser Statistiker nun benötigt, um Muster
+
+aus Daten zu extrahieren.
+
+Von nun an wurde
+
+ein neues Schlagwort geprägt: Data Mining.
+
+In ähnlicher Weise
+
+könnte derselbe Statistiker dank neuer mathematischer und statistischer
+
+Modelle nun genauere Vorhersagen treffen, wenn
+
+er ein paar Jahre weiter geht.
+
+Und wieder hat ein
+
+anderer Begriff seinen Weg in das
+
+ohnehin schon aufgeblähte Wirtschaftsglossar gefunden:
+
+die prädiktive Analytik.
+
+Hat die Statistikerin zu diesem Zeitpunkt ihren Beruf gewechselt?
+
+Nö.
+
+Sind ihre Ziele anders?
+
+Nein, nicht wirklich.
+
+Allerdings ist sie jetzt besser qualifiziert,
+
+um Teil der Statistikabteilung oder des
+
+Teams für prädiktive Analysen
+
+zu sein oder den Titel Data Scientist zu tragen.
+
+Es ist jetzt hoffentlich leicht zu erkennen,
+
+wie sich diese Schlagworte im Laufe der Zeit entwickeln
+
+und wie jemand, der vor 25 Jahren als Statistiker
+
+galt und mit den modernen Technologien Schritt
+
+gehalten hatte, heute in eine Vielzahl von Berufskategorien
+
+passen könnte.
+
+Interessant, aber
+
+ein bisschen chaotisch, oder?
+
+Eine weitere Ursache für die Verwirrung,
+
+die sich aus der gerade erwähnten ergibt, liegt
+
+bei den Personalleitern, die verständlicherweise
+
+mit der Flut neuer Begriffe und Schlagwörter, die umherfliegen, überfordert sein können.
+
+Dies führt dazu, dass sie Stellen ungenau bezeichnen und oft den Eindruck
+
+erwecken, dass sie sie aus einer Laune heraus auswählen.
+
+Ein Vertreter der Personalabteilung könnte eine Stelle als Datenanalysespezialist
+
+bezeichnen.
+
+In Wirklichkeit brauchen
+
+sie einen Datenanalysten.
+
+Ein anderes Unternehmen kann einen Junior Data Scientist einstellen,
+
+wenn es einen Business Intelligence-Analysten benötigt.
+
+Natürlich gibt es viele Unternehmen, die
+
+ihre Stellenausschreibungen hervorragend formulieren,
+
+aber das ist nicht überall Standard, was zu einem noch
+
+größeren Durcheinander führen kann.
+
+Wie bereits erwähnt, kann die Welt der Daten
+
+und der Datenwissenschaft überwältigend erscheinen und dazu führen,
+
+dass man sich vor allem, was mit
+
+Daten zu tun hat, versteckt.
+
+Aber haben Sie noch ein wenig Geduld mit uns.
+
+Wir, das 365 Data Science Team, sind hier, um Ihnen zu helfen,
+
+das Durcheinander zu sortieren
+
+und Data Science in einem ganz neuen, helleren
+
+und klareren Licht zu sehen.
+
+Wir haben eine einzigartige Infografik entworfen,
+
+die alles zusammenfasst.
+
+Natürlich könnten Sie im Internet nach
+
+verschiedenen Glossaren suchen,
+
+aber warum Zeit verschwenden?
+
+Bei uns finden Sie eine aggregierte, übersichtliche
+
+und auf den Punkt gebrachte Struktur mit allen
+
+Fach- und Geschäftsbegriffen, die im Bereich
+
+der Datenwissenschaft häufig verwendet werden.
+
+Wir beginnen mit einer Klärung der Gemeinsamkeiten
+
+und Unterschiede zwischen den Begriffen
+
+Business Analytics, Data
+
+Analytics, Data Science,
+
+Business Intelligence und
+
+Machine Learning.
+
+Dann konzentrieren wir uns darauf, Ihnen dabei zu helfen, die Definitionen,
+
+die Sie wissen müssen, auf effektive Weise zu verdauen.
+
+Am Ende werden Sie mehr
+
+als fähig sein, verschiedene Ausdrücke und Schlagworte
+
+mit den entsprechenden Bereichen der Datenwissenschaft
+
+in Verbindung zu bringen und anzuwenden.
+
+Worauf warten wir also noch?
+
+Fangen wir gleich damit an.
+
